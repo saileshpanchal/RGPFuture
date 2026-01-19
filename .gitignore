@@ -2,3 +2,6 @@
 *.xcuserstate
 DerivedData/
 .build/
+
+# Git worktrees
+.worktrees/
