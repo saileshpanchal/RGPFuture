@@ -16,7 +16,7 @@
 //   story.variablesState["damage_amount"] = 12
 //   story.ChoosePathString("melee_hit")
 // ============================================================================
-INCLUDE world.ink
+INCLUDE hommlet_world_v1.ink
 
 // === COMBAT CONTEXT ===
 // Set by game engine before each narration call.

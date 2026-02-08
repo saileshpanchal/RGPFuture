@@ -1,5 +1,5 @@
 // METADATA: npc=jaroo_ashstaff, location=the_grove, class=druid, level=7
-INCLUDE world.ink
+INCLUDE hommlet_world_v1.ink
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false

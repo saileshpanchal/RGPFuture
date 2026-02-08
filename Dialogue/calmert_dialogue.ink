@@ -1,5 +1,5 @@
 // METADATA: npc=calmert, location=church_of_st_cuthbert, class=cleric, level=3
-INCLUDE world.ink
+INCLUDE hommlet_world_v1.ink
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false

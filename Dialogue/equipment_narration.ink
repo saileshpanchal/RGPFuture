@@ -13,7 +13,7 @@
 //   story.ChoosePathString("equip_chain_mail")
 //   story.ChoosePathString("use_healing_potion")
 // ============================================================================
-INCLUDE world.ink
+INCLUDE hommlet_world_v1.ink
 
 // === ITEM CONTEXT ===
 // Set by game engine before diverting to a knot.

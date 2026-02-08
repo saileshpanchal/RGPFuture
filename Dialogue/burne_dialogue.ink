@@ -1,5 +1,5 @@
 // METADATA: npc=burne, location=inn_of_the_welcome_wench, class=magic_user, level=8
-INCLUDE world.ink
+INCLUDE hommlet_world_v1.ink
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false

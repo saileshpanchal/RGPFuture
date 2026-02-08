@@ -1,16 +1,24 @@
 // ============================================================================
-// RPGFuture World Preamble
-// VERSION: world_v1
+// Hommlet World Preamble
+// FILE: hommlet_world_v1.ink
 // ============================================================================
-// INCLUDE this file at the top of every NPC dialogue file.
+// INCLUDE this file at the top of every NPC dialogue file for the Hommlet world.
 // It defines the game API contract — the only ways dialogue can interact
 // with the game world. Authors work within these confines.
 //
+// USAGE:
+//   INCLUDE hommlet_world_v1.ink
+//
+// WorldBuilder validates that:
+//   1. This file was exported for the world being imported into
+//   2. The INCLUDE filename in compiled .ink.json matches this file
+//   3. The WORLD_PREAMBLE_ID matches the world's exported preamble
+//
 // VERSION HISTORY:
-//   world_v1 (2026-02-08): Initial release with core API
+//   hommlet_world_v1 (2026-02-08): Initial release
 //     - Player state VARs (name, level, gold, hp, class)
 //     - Pathfinder ability modifiers
-//     - World state flags
+//     - Hommlet-specific world flags (temple_destroyed, moathouse_explored, etc.)
 //     - Query EXTERNALs (hasItem, checkSkill, getRelationship, etc.)
 //     - Effect EXTERNALs (takeGold, heal, modifyRelationship, etc.)
 //     - Utility functions (can_afford, is_wounded, etc.)
@@ -27,8 +35,8 @@
 //   Tags       → UI presentation hints
 // ============================================================================
 
-// Version identifier - WorldBuilder checks this to validate compatibility
-VAR WORLD_INK_VERSION = "world_v1"
+// Preamble identifier - WorldBuilder checks this matches the world export
+VAR WORLD_PREAMBLE_ID = "hommlet_world_v1"
 
 
 // === PLAYER STATE ===
