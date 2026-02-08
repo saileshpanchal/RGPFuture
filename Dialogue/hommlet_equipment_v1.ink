@@ -1,12 +1,13 @@
 // ============================================================================
-// Equipment Narration
+// Hommlet Equipment Narration
+// FILE: hommlet_equipment_v1.ink
 // ============================================================================
 // Provides narrative descriptions for weapons, armor, and items.
 // The game engine loads this as a Story and diverts to the appropriate knot
 // when a player examines, equips, or uses an item.
 //
-// Complements standard_equipment.md which provides mechanical stats.
-// Same item IDs used in both places.
+// AUTHORS: Add new item descriptions, magical item reveals, etc.
+// WorldBuilder imports the compiled .ink.json and validates item IDs exist.
 //
 // Usage from game engine:
 //   story.ChoosePathString("examine_longsword")
@@ -14,6 +15,9 @@
 //   story.ChoosePathString("use_healing_potion")
 // ============================================================================
 INCLUDE hommlet_world_v1.ink
+
+// File identifier for WorldBuilder validation
+VAR INK_FILE_ID = "hommlet_equipment_v1"
 
 // === ITEM CONTEXT ===
 // Set by game engine before diverting to a knot.

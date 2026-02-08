@@ -1,5 +1,11 @@
+// ============================================================================
+// FILE: hommlet_burne_dialogue_v1.ink
 // METADATA: npc=burne, location=inn_of_the_welcome_wench, class=magic_user, level=8
+// ============================================================================
 INCLUDE hommlet_world_v1.ink
+
+// File identifier for WorldBuilder validation
+VAR INK_FILE_ID = "hommlet_burne_dialogue_v1"
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false

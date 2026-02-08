@@ -1,5 +1,6 @@
 // ============================================================================
-// Combat Narration
+// Hommlet Combat Narration
+// FILE: hommlet_combat_v1.ink
 // ============================================================================
 // Provides narrative text for combat events: attacks, damage, wounds, deaths,
 // critical hits, misses, and spell effects.
@@ -7,8 +8,8 @@
 // The game engine loads this as a Story and diverts to knots based on
 // combat events. Variables are set before each divert.
 //
-// Complements CombatManager.swift which handles mechanics.
-// Complements world_spells.md which provides hit_description templates.
+// AUTHORS: Add new weapon/attack descriptions, combat flourishes, etc.
+// WorldBuilder imports the compiled .ink.json and validates entity references.
 //
 // Usage from game engine:
 //   story.variablesState["attacker_name"] = "Jaroo"
@@ -17,6 +18,9 @@
 //   story.ChoosePathString("melee_hit")
 // ============================================================================
 INCLUDE hommlet_world_v1.ink
+
+// File identifier for WorldBuilder validation
+VAR INK_FILE_ID = "hommlet_combat_v1"
 
 // === COMBAT CONTEXT ===
 // Set by game engine before each narration call.

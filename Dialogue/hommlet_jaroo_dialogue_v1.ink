@@ -1,5 +1,11 @@
+// ============================================================================
+// FILE: hommlet_jaroo_dialogue_v1.ink
 // METADATA: npc=jaroo_ashstaff, location=the_grove, class=druid, level=7
+// ============================================================================
 INCLUDE hommlet_world_v1.ink
+
+// File identifier for WorldBuilder validation
+VAR INK_FILE_ID = "hommlet_jaroo_dialogue_v1"
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false

@@ -1,5 +1,11 @@
+// ============================================================================
+// FILE: hommlet_calmert_dialogue_v1.ink
 // METADATA: npc=calmert, location=church_of_st_cuthbert, class=cleric, level=3
+// ============================================================================
 INCLUDE hommlet_world_v1.ink
+
+// File identifier for WorldBuilder validation
+VAR INK_FILE_ID = "hommlet_calmert_dialogue_v1"
 
 // === NPC-SPECIFIC STATE ===
 VAR met_before = false
