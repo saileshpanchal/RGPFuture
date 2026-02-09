@@ -12,7 +12,7 @@ VAR met_before = false
 VAR trust_level = 0
 VAR donated = false
 
--> start
+-> jaroo_start
 
 // === LOCATION: THE GROVE ===
 // Environment and object descriptions live alongside the dialogue.
@@ -47,7 +47,7 @@ Small offerings rest on top — dried herbs, a clay cup, a few tarnished coppers
 
 // === STORY START ===
 
-=== start ===
+=== jaroo_start ===
 
 {met_before:
     The grove is unchanged — the oaks, the stones, the quiet. # type:environment

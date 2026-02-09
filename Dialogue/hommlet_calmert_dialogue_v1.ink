@@ -13,7 +13,7 @@ VAR trust_level = 0
 VAR donated = false
 VAR has_holy_water = false
 
--> start
+-> calmert_start
 
 // === LOCATION: CHURCH OF ST. CUTHBERT ===
 
@@ -48,7 +48,7 @@ This leads to the Canon's quarters. Calmert stands near it like a sentry. # type
 
 // === STORY START ===
 
-=== start ===
+=== calmert_start ===
 
 {met_before:
     The church is as you left it — candlelight, stone, silence. # type:environment

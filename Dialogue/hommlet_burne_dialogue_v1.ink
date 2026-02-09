@@ -12,7 +12,7 @@ VAR met_before = false
 VAR trust_level = 0
 VAR purchased_spell = false
 
--> start
+-> burne_start
 
 // === LOCATION: INN OF THE WELCOME WENCH (PRIVATE CORNER) ===
 
@@ -42,7 +42,7 @@ A second glass sits across the table, also untouched. Waiting for Rufus, perhaps
 
 // === STORY START ===
 
-=== start ===
+=== burne_start ===
 
 {met_before:
     The same corner, the same bottle. Burne is where you left him. # type:environment

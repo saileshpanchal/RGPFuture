@@ -97,9 +97,10 @@ VAR hit_location = "torso"             // head, torso, left_arm, right_arm, left
 VAR target_hp_percent = 100            // 0-100, after damage applied
 VAR attacker_is_player = true
 
--> start
+-> _combat_entry
 
-=== start ===
+=== _combat_entry ===
+// Default entry — game engine should divert to specific knots directly (melee_hit, ranged_hit, etc.)
 -> END
 
 

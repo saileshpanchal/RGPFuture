@@ -130,10 +130,10 @@ VAR item_condition = "good"            // pristine, good, worn, damaged, broken
 VAR item_magical = false
 VAR item_bonus = 0                     // Enhancement bonus (+1, +2, etc.)
 
--> start
+-> _equipment_entry
 
-=== start ===
-// Default entry — game engine should divert to specific knots directly.
+=== _equipment_entry ===
+// Default entry — game engine should divert to specific knots directly (examine_longsword, etc.)
 -> END
 
 

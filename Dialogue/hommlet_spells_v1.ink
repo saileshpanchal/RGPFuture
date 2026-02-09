@@ -116,9 +116,10 @@ VAR save_dc = 15
 VAR targets_affected = 1
 VAR target_hp_percent = 100            // For damage_severity after spell damage
 
--> start
+-> _spells_entry
 
-=== start ===
+=== _spells_entry ===
+// Default entry — game engine should divert to specific knots directly (cast_fireball, etc.)
 -> END
 
 
@@ -141,8 +142,6 @@ VAR target_hp_percent = 100            // For damage_severity after spell damage
         - else:
             {target_hp_percent <= 50:
                 The spell leaves its mark. {target_name} is hurt but fighting. # type:narration
-            - else:
-                // Above 50% — no extra severity text
             }
         }
     }
