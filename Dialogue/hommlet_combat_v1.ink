@@ -255,8 +255,6 @@ A perfect shot. # type:narration # effect:critical_hit
         - else:
             {target_hp_percent <= 50:
                 {target_name} absorbs the hit with a grunt, but the wound tells. # type:narration
-            - else:
-                // Above 50% — no extra severity text
             }
         }
     }
